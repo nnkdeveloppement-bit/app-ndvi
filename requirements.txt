@@ -1,0 +1,15 @@
+# Fichier: requirements.txt
+# --------------------------------------------------
+# Core de l'application
+streamlit==1.28.0
+numpy==1.24.3
+matplotlib==3.7.2
+Pillow==10.1.0  # Pour la manipulation d'images simple
+
+# Pour des données raster plus légères
+# REMPLACE 'rasterio' qui est lourd et instable par 'imageio' ou 'opencv'
+# Pour notre cas NDVI avec des fichiers image standard, c'est suffisant.
+imageio==2.31.5
+
+# Pour la manipulation de fichiers zip/temp
+python-dotenv==1.0.0
